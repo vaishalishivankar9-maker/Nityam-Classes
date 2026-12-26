@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nityam Classes</title>
+    <style>
+        /* Reset and Base Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            color: #333333;
+            text-align: center;
+        }
+
+        /* Header - Violet */
+        header {
+            background-color: #6a0dad;
+            color: #ffffff;
+            padding: 25px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* Big Institute Image */
+        .institute-image {
+            width: 100%;
+            max-height: 450px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 4px solid #2e8b57; /* Green border */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Tagline Section - Green */
+        .tagline {
+            background-color: #2e8b57;
+            color: #ffffff;
+            padding: 15px;
+            margin: 25px 0;
+            border-radius: 8px;
+            font-size: 1.4rem;
+            font-weight: bold;
+        }
+
+        /* Student Achievements Section */
+        .achievements {
+            margin: 30px 0;
+        }
+
+        .achievements h2 {
+            color: #6a0dad;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #f9f6fc; /* Very light violet tint */
+            border: 2px solid #6a0dad;
+            border-top: 6px solid #2e8b57; /* Green top accent */
+            border-radius: 8px;
+            padding: 20px 30px;
+            min-width: 180px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .card h3 {
+            margin: 0 0 10px 0;
+            color: #333333;
+            font-size: 1.2rem;
+        }
+
+        .card p {
+            margin: 0;
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #2e8b57;
+        }
+
+        /* Footer - Violet */
+        footer {
+            background-color: #6a0dad;
+            color: #ffffff;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 1.1rem;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Nityam Classes</h1>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Big Image of Institute -->
+        <img 
+            src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1200&q=80" 
+            alt="Nityam Classes Classroom" 
+            class="institute-image"
+        >
+
+        <!-- Target Students Banner -->
+        <div class="tagline">
+            For 5th to 10th Standard Students
+        </div>
+
+        <!-- Student Achievements -->
+        <div class="achievements">
+            <h2>Student Achievements</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Student A</h3>
+                    <p>90%</p>
+                </div>
+                <div class="card">
+                    <h3>Student B</h3>
+                    <p>99%</p>
+                </div>
+                <div class="card">
+                    <h3>Student C</h3>
+                    <p>88%</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>Since:</strong> 2000</p>
+        <p><strong>Contact Details:</strong> 9096009698</p>
+    </footer>
+
+</body>
+</html>
